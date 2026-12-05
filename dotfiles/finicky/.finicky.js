@@ -46,9 +46,18 @@ export default {
                 "outlook.office365.com/*",
                 "*.office.net/*",
                 "linear.app/*",
-                "*.microsoft/*"
+                "*.microsoft/*",
+                "*.paynet.my/*"
             ],
             browser: "Google Chrome:Work"
+        },
+        {
+            match:
+                [
+                "*.google.com/o/saml2/*"
+                ],
+            browser: "Google Chrome:fave"
         }
+
     ]
 };
