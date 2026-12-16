@@ -79,6 +79,9 @@ alias watchlist='py mas-watchlist-parser.py --config mas-watchlist-config.json -
 # alias bupc='brew bundle check || brew bundle --all --cleanup || true; brew bundle cleanup -f || true; brew cleanup --prune=all || true; brew autoremove || true; brew upgrade || true'
 alias brewup='brew update && brew upgrade --greedy -v && brew autoremove -v && brew cleanup --prune=all && brew doctor && claude update'
 
+# Commits Obsidian vault changes (if any) and pushes to git remote (if configured)
+alias obsidian-git='cd ~/Documents/Obsidian/smnd-cc && git add -A && git diff --cached --quiet || git commit -m "auto-commit: $(date +%Y-%m-%d_%H:%M:%S)" && git push'
+
 # Python helpers
 alias py='python3'
 
